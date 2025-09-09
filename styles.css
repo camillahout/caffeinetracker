@@ -1,0 +1,32 @@
+:root{--limit:400;--bg:#0f1720;--card:#0b1220;--accent:#16a34a;--warn:#f59e0b;--danger:#ef4444;--muted:#94a3b8}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;margin:0;background:linear-gradient(180deg,#071021 0%, #081726 100%);color:#e6eef8;display:flex;align-items:center;justify-content:center;padding:24px}
+.container{width:100%;max-width:540px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.04);padding:20px;border-radius:12px}
+h1{margin:0 0 12px;font-size:20px}
+.summary{margin-bottom:16px}
+.total{display:flex;justify-content:space-between;align-items:baseline}
+.label{font-size:13px;color:var(--muted)}
+.value{font-size:28px;font-weight:700}
+.progress-wrap{width:100%;height:16px;background:rgba(255,255,255,0.04);border-radius:12px;overflow:hidden;margin-top:12px}
+.progress{height:100%;width:0%;background:var(--accent);transition:width 300ms ease, background 300ms ease}
+.status{margin-top:8px;color:var(--muted);font-size:13px}
+.calendar-wrap{margin-top:12px}
+.calendar-title{margin:8px 0 6px;font-size:13px;color:var(--muted)}
+.calendar-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}
+.cal-cell{padding:8px;border-radius:8px;background:rgba(255,255,255,0.02);text-align:center;font-size:12px;color:var(--muted)}
+.cal-cell .day{font-weight:700;color:inherit}
+.cal-cell .amt{display:block;margin-top:6px;font-weight:600}
+.cal-low{background:rgba(22,163,74,0.12)}
+.cal-warn{background:rgba(245,158,11,0.12)}
+.cal-high{background:rgba(239,68,68,0.12)}
+.controls{display:flex;flex-direction:column;gap:12px;margin-bottom:16px}
+.buttons{display:flex;gap:8px}
+.drink-btn{flex:1;padding:12px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);color:inherit;font-weight:600;cursor:pointer}
+.drink-btn .small{font-weight:400;opacity:0.85;font-size:12px}
+.reset{padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.06);background:#1f2937;color:#fff;font-weight:700;cursor:pointer}
+.log{margin-top:8px}
+.log-list{list-style:none;padding:0;margin:8px 0 0;max-height:160px;overflow:auto;border-top:1px dashed rgba(255,255,255,0.02)}
+.log-list li{padding:8px 0;border-bottom:1px dashed rgba(255,255,255,0.02);font-size:13px;color:var(--muted)}
+.note{font-size:12px;color:var(--muted);margin-top:12px}
+@media (max-width:420px){.buttons{flex-direction:column}}
